@@ -1,0 +1,25 @@
+# Arquivos compilados
+*.class
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
+
+# IDE IntelliJ
+.idea/
+*.iml
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
